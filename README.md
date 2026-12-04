@@ -12,7 +12,7 @@ The Event Market connects event customers with vendors. Discovery, bookings, bud
 
 ## My contribution
 
-I'm **Saad Shakeel**, the Full-Stack Software Engineer behind [SaadStack](https://www.saadstack.net). I built the core customer and vendor flows described in my portfolio.
+I'm **Saad Shakeel**, a Full-Stack Software Engineer. [SaadStack](https://www.saadstack.net) is my personal portfolio. I built the core customer and vendor flows described in my portfolio.
 
 - Vendor search and discovery.
 - Booking, budgeting, contract, and review flows.
